@@ -76,7 +76,7 @@ Once you have a list of curated accessions, you can use `efetch` to download the
 ```bash
 efetch -input final_nucleotide_accessions_list.txt -db nucleotide -format fasta >> final_nucleotide_accessions.fa
 ```
-
+<!--
 
 ## Building a metabarcoding reference sequence database
 
@@ -119,6 +119,8 @@ Note that only one match per accession is kept, with the "winner" of multiple ma
   - outputs three csv files with unfiltered BLAST results, filtered BLAST results, and deduplicated sequence database
 
 Note that each seed sequence can match *multiple* reference sequences, but only one match per reference is kept, with the "winner" of multiple matches chosen from the sequence with the highest bitscore. The database includes the accession, sequence length, sequence, taxonomy (kingdom through species), original GenBank sequence description, and some other info about the match.
+
+-->
 
 #### `05_db_summary_and_export.R`
 * Import the database csv files, summarize results, filter database further (if desired)
