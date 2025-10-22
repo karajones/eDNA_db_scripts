@@ -120,10 +120,8 @@ Note that only one match per accession is kept, with the "winner" of multiple ma
 
 Note that each seed sequence can match *multiple* reference sequences, but only one match per reference is kept, with the "winner" of multiple matches chosen from the sequence with the highest bitscore. The database includes the accession, sequence length, sequence, taxonomy (kingdom through species), original GenBank sequence description, and some other info about the match.
 
--->
-
 #### `05_db_summary_and_export.R`
 * Import the database csv files, summarize results, filter database further (if desired)
 * Export formatted database for use in taxonomy assignment
 
-
+-->
